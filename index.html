@@ -1,0 +1,1776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marbles Clothing | Joyful Kids & Baby Fashion</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Fredoka (playful display) & Nunito (crisp rounded body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Fredoka', 'cursive', 'sans-serif'],
+            sans: ['Nunito', 'sans-serif'],
+          },
+          colors: {
+            marbles: {
+              coral: '#FF6B6B',
+              sunshine: '#FFD93D',
+              mint: '#6BCB77',
+              sky: '#4D96FF',
+              lavender: '#9B5DE5',
+              peach: '#FF9F1C',
+              cream: '#FFFDF7',
+            }
+          },
+          animation: {
+            'float-slow': 'float 6s ease-in-out infinite',
+            'float-delayed': 'float 7s ease-in-out 2s infinite',
+            'drift': 'drift 25s linear infinite',
+            'wiggle': 'wiggle 1s ease-in-out infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+              '50%': { transform: 'translateY(-14px) rotate(2deg)' },
+            },
+            drift: {
+              '0%': { transform: 'translateX(-10%)' },
+              '50%': { transform: 'translateX(10%)' },
+              '100%': { transform: 'translateX(-10%)' },
+            },
+            wiggle: {
+              '0%, 100%': { transform: 'rotate(-3deg)' },
+              '50%': { transform: 'rotate(3deg)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom stitched border effect */
+    .stitched-card {
+      position: relative;
+    }
+    .stitched-card::after {
+      content: '';
+      position: absolute;
+      inset: 5px;
+      border: 2px dashed rgba(255, 255, 255, 0.75);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+    .stitched-dark::after {
+      content: '';
+      position: absolute;
+      inset: 5px;
+      border: 2px dashed rgba(77, 150, 255, 0.35);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+
+    /* Hide scrollbar for horizontal category bars */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Stitched SVG text stroke effect */
+    .stitched-letter {
+      paint-order: stroke fill;
+      stroke-linejoin: round;
+    }
+  </style>
+</head>
+<body class="bg-marbles-cream text-slate-800 font-sans antialiased selection:bg-marbles-sunshine selection:text-slate-900 overflow-x-hidden">
+
+  <!-- ========================================================= -->
+  <!-- 1. FESTIVE TOP BUNTING BANNER                             -->
+  <!-- ========================================================= -->
+  <div class="w-full bg-gradient-to-r from-sky-50 via-amber-50 to-rose-50 overflow-hidden leading-none select-none relative z-30">
+    <svg class="w-full h-7 sm:h-9 block" viewBox="0 0 1200 38" preserveAspectRatio="none" aria-hidden="true">
+      <!-- Bunting String -->
+      <path d="M0,2 Q300,12 600,3 T1200,4" fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 2" />
+      <!-- Repeating Festive Pennant Triangles with Stitched Accents -->
+      <g id="bunting-flags">
+        <!-- Generated via inline SVG polygons for crisp rendering -->
+        <polygon points="10,3 58,5 34,34" fill="#FF6B6B" />
+        <polygon points="16,6 52,7 34,29" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="62,5 110,7 86,35" fill="#FFD93D" />
+        <polygon points="68,8 104,9 86,30" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="114,7 162,8 138,36" fill="#6BCB77" />
+        <polygon points="120,10 156,10 138,31" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="166,8 214,9 190,36" fill="#4D96FF" />
+        <polygon points="172,11 208,11 190,31" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="218,9 266,9 242,36" fill="#9B5DE5" />
+        <polygon points="224,12 260,12 242,31" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="270,9 318,8 294,35" fill="#FF9F1C" />
+        <polygon points="276,12 312,11 294,30" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="322,8 370,7 346,34" fill="#FF6B6B" />
+        <polygon points="328,11 364,10 346,29" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="374,7 422,5 398,33" fill="#FFD93D" />
+        <polygon points="380,10 416,8 398,28" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="426,5 474,4 450,32" fill="#6BCB77" />
+        <polygon points="432,8 468,7 450,27" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="478,4 526,3 502,32" fill="#4D96FF" />
+        <polygon points="484,7 520,6 502,27" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="530,3 578,3 554,32" fill="#9B5DE5" />
+        <polygon points="536,6 572,6 554,27" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="582,3 630,4 606,33" fill="#FF9F1C" />
+        <polygon points="588,6 624,7 606,28" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="634,4 682,6 658,34" fill="#FF6B6B" />
+        <polygon points="640,7 676,9 658,29" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="686,6 734,8 710,35" fill="#FFD93D" />
+        <polygon points="692,9 728,11 710,30" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="738,8 786,9 762,36" fill="#6BCB77" />
+        <polygon points="744,11 780,12 762,31" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="790,9 838,9 814,36" fill="#4D96FF" />
+        <polygon points="796,12 832,12 814,31" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="842,9 890,8 866,35" fill="#9B5DE5" />
+        <polygon points="848,12 884,11 866,30" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="894,8 942,7 918,34" fill="#FF9F1C" />
+        <polygon points="900,11 936,10 918,29" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="946,7 994,5 970,33" fill="#FF6B6B" />
+        <polygon points="952,10 988,8 970,28" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="998,5 1046,4 1022,32" fill="#FFD93D" />
+        <polygon points="1004,8 1040,7 1022,27" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="1050,4 1098,4 1074,32" fill="#6BCB77" />
+        <polygon points="1056,7 1092,7 1074,27" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="1102,4 1150,4 1126,32" fill="#4D96FF" />
+        <polygon points="1108,7 1144,7 1126,27" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+
+        <polygon points="1154,4 1196,4 1175,32" fill="#9B5DE5" />
+        <polygon points="1159,7 1191,7 1175,27" fill="none" stroke="#FFF" stroke-width="1.2" stroke-dasharray="3 2" />
+      </g>
+    </svg>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 2. TOP UTILITY BAR (FirstCry Inspired)                    -->
+  <!-- ========================================================= -->
+  <div class="bg-slate-900 text-white text-xs py-1.5 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <button onclick="openPincodeModal()" class="flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 px-2.5 py-1 rounded-full transition cursor-pointer">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-marbles-sunshine"></i>
+          <span>Deliver to: <strong id="current-pincode" class="text-marbles-sunshine">411018, Pune</strong></span>
+          <i data-lucide="chevron-down" class="w-3 h-3 text-slate-400"></i>
+        </button>
+        <span class="hidden md:inline text-slate-400">|</span>
+        <span class="hidden md:inline-flex items-center gap-1 text-emerald-300 font-semibold">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Use code <strong class="underline">MARBLES20</strong> for Extra 20% Off!
+        </span>
+      </div>
+
+      <div class="flex items-center gap-4 text-slate-300 font-semibold">
+        <button onclick="showToast('Stores & Playhouses: 140+ stores open across India!')" class="hover:text-marbles-sunshine transition hidden sm:inline">Stores & Playhouses</button>
+        <button onclick="showToast('Order Tracking: Enter your Order ID in My Account.')" class="hover:text-marbles-sunshine transition">Track Order</button>
+        <button onclick="showToast('24x7 Parent Care Support: 1800-123-KIDS')" class="hover:text-marbles-sunshine transition hidden sm:inline">Support</button>
+        <button onclick="showToast('Welcome to Marbles Parenting Club!')" class="text-marbles-sunshine hover:underline">Marbles Club</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 3. MAIN HEADER WITH HOT AIR BALLOON + STITCHED LOGO       -->
+  <!-- ========================================================= -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-amber-100">
+    <div class="max-w-7xl mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
+
+      <!-- Custom SVG Brand Logo: Hot Air Balloon + Stitched Multicolored MARBLES Wordmark -->
+      <a href="#" onclick="resetFilters(event)" class="flex items-center gap-2 group focus:outline-none" aria-label="Marbles Clothing Home">
+        <svg class="w-52 sm:w-64 h-14 sm:h-16 overflow-visible" viewBox="0 0 330 82" xmlns="http://www.w3.org/2000/svg">
+          <!-- Whimsical Hot Air Balloon Icon (Left) -->
+          <g class="group-hover:-translate-y-1 transition-transform duration-300">
+            <!-- Balloon Envelope Panels -->
+            <path d="M36,6 C16,6 10,24 14,38 C17,48 26,54 28,58 L44,58 C46,54 55,48 58,38 C62,24 56,6 36,6 Z" fill="#FF6B6B" stroke="#1E293B" stroke-width="2" />
+            <!-- Center Yellow Panel -->
+            <path d="M36,6 C26,6 23,24 25,38 C26,48 31,54 32,58 L40,58 C41,54 46,48 47,38 C49,24 46,6 36,6 Z" fill="#FFD93D" stroke="#1E293B" stroke-width="1.8" />
+            <!-- Inner Sky Blue Stripe -->
+            <path d="M36,6 C31,6 30,24 31,38 C31.5,48 34,54 34.5,58 L37.5,58 C38,54 40.5,48 41,38 C42,24 41,6 36,6 Z" fill="#4D96FF" />
+            <!-- Stitched Dashed Detail on Balloon -->
+            <path d="M18,22 Q36,28 54,22" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-dasharray="3 2.5" />
+            <path d="M17,35 Q36,41 55,35" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-dasharray="3 2.5" />
+            <!-- Ropes -->
+            <line x1="29" y1="58" x2="31" y2="65" stroke="#78350F" stroke-width="1.8" />
+            <line x1="43" y1="58" x2="41" y2="65" stroke="#78350F" stroke-width="1.8" />
+            <!-- Wicker Basket -->
+            <rect x="28" y="65" width="16" height="10" rx="3" fill="#D97706" stroke="#1E293B" stroke-width="1.8" />
+            <line x1="30" y1="69" x2="42" y2="69" stroke="#FEF3C7" stroke-width="1.2" stroke-dasharray="2 2" />
+            <!-- Little Sparkle Stars -->
+            <circle cx="10" cy="14" r="2.2" fill="#FFD93D" />
+            <circle cx="62" cy="18" r="2.5" fill="#6BCB77" />
+          </g>
+
+          <!-- Stitched Multicolored "MARBLES" Wordmark -->
+          <g transform="translate(72, 54)" font-family="'Fredoka', sans-serif" font-weight="700" font-size="40">
+            <!-- M - Coral Red -->
+            <g transform="rotate(-3, 16, -15)">
+              <text x="0" y="0" fill="#FF6B6B" stroke="#1E293B" stroke-width="4.5" class="stitched-letter">M</text>
+              <text x="0" y="0" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="3 2.5">M</text>
+            </g>
+            <!-- A - Sunshine Yellow -->
+            <g transform="rotate(2, 48, -15)">
+              <text x="35" y="0" fill="#FFD93D" stroke="#1E293B" stroke-width="4.5" class="stitched-letter">A</text>
+              <text x="35" y="0" fill="none" stroke="#1E293B" stroke-width="1.1" stroke-dasharray="3 2.5">A</text>
+            </g>
+            <!-- R - Sky Blue -->
+            <g transform="rotate(-2, 78, -15)">
+              <text x="65" y="0" fill="#4D96FF" stroke="#1E293B" stroke-width="4.5" class="stitched-letter">R</text>
+              <text x="65" y="0" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="3 2.5">R</text>
+            </g>
+            <!-- B - Mint Green -->
+            <g transform="rotate(3, 108, -15)">
+              <text x="94" y="0" fill="#6BCB77" stroke="#1E293B" stroke-width="4.5" class="stitched-letter">B</text>
+              <text x="94" y="0" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="3 2.5">B</text>
+            </g>
+            <!-- L - Lavender Purple -->
+            <g transform="rotate(-3, 134, -15)">
+              <text x="122" y="0" fill="#9B5DE5" stroke="#1E293B" stroke-width="4.5" class="stitched-letter">L</text>
+              <text x="122" y="0" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="3 2.5">L</text>
+            </g>
+            <!-- E - Tangerine Peach -->
+            <g transform="rotate(2, 160, -15)">
+              <text x="146" y="0" fill="#FF9F1C" stroke="#1E293B" stroke-width="4.5" class="stitched-letter">E</text>
+              <text x="146" y="0" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="3 2.5">E</text>
+            </g>
+            <!-- S - Bubblegum Pink -->
+            <g transform="rotate(-2, 186, -15)">
+              <text x="172" y="0" fill="#F472B6" stroke="#1E293B" stroke-width="4.5" class="stitched-letter">S</text>
+              <text x="172" y="0" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="3 2.5">S</text>
+            </g>
+          </g>
+          <!-- Subtitle Tagline -->
+          <text x="75" y="72" font-family="'Nunito', sans-serif" font-weight="800" font-size="10.5" letter-spacing="2.8" fill="#64748B">KIDS &amp; BABY BOUTIQUE</text>
+        </svg>
+      </a>
+
+      <!-- Search Bar (FirstCry Style) -->
+      <div class="order-3 md:order-2 w-full md:w-auto md:flex-1 max-w-xl">
+        <div class="relative flex items-center">
+          <input
+            type="text"
+            id="search-input"
+            oninput="handleSearch(this.value)"
+            placeholder="Search for frocks, rompers, organic onesies, sneakers..."
+            class="w-full pl-4 pr-12 py-2.5 rounded-full border-2 border-amber-300 bg-amber-50/40 focus:bg-white focus:border-marbles-sky focus:outline-none text-sm font-semibold placeholder:text-slate-400 transition"
+          />
+          <button
+            onclick="document.getElementById('catalog-section').scrollIntoView({behavior:'smooth'})"
+            class="absolute right-1.5 bg-marbles-coral hover:bg-rose-500 text-white p-2 rounded-full transition shadow-sm cursor-pointer"
+            aria-label="Search"
+          >
+            <i data-lucide="search" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Action Buttons: Account, Wishlist, Cart -->
+      <div class="order-2 md:order-3 flex items-center gap-2 sm:gap-3">
+        <!-- Wishlist Button -->
+        <button
+          onclick="toggleDrawer('wishlist')"
+          class="relative flex items-center gap-1.5 px-3 py-2 rounded-2xl bg-rose-50 hover:bg-rose-100 text-rose-600 font-bold text-sm transition cursor-pointer"
+          aria-label="Wishlist"
+        >
+          <i data-lucide="heart" class="w-5 h-5 fill-rose-500 text-rose-500"></i>
+          <span class="hidden sm:inline">Shortlist</span>
+          <span id="wishlist-badge" class="bg-rose-500 text-white text-xs font-extrabold px-1.5 py-0.5 rounded-full min-w-[20px] text-center">0</span>
+        </button>
+
+        <!-- Cart Button -->
+        <button
+          onclick="toggleDrawer('cart')"
+          class="relative flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-marbles-sunshine hover:bg-amber-300 text-slate-900 font-extrabold text-sm shadow-sm transition cursor-pointer"
+          aria-label="Shopping Cart"
+        >
+          <i data-lucide="shopping-bag" class="w-5 h-5 text-slate-900"></i>
+          <span class="hidden sm:inline">Cart</span>
+          <span id="cart-badge" class="bg-marbles-coral text-white text-xs font-extrabold px-2 py-0.5 rounded-full min-w-[22px] text-center">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- 4. MEGA NAVIGATION BAR (FirstCry Inspired)                -->
+    <!-- ========================================================= -->
+    <nav class="bg-gradient-to-r from-amber-300 via-marbles-sunshine to-amber-300 border-t border-amber-400/40">
+      <div class="max-w-7xl mx-auto px-4 flex items-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar py-1.5 text-xs sm:text-sm font-extrabold text-slate-800 whitespace-nowrap">
+        <button onclick="filterByCategory('All')" data-cat="All" class="nav-cat-btn bg-white text-slate-900 px-3 py-1.5 rounded-xl shadow-sm transition cursor-pointer">
+          All Categories
+        </button>
+        <button onclick="filterByCategory('Boy Fashion')" data-cat="Boy Fashion" class="nav-cat-btn hover:bg-white/60 px-3 py-1.5 rounded-xl transition cursor-pointer">
+          Boy Fashion
+        </button>
+        <button onclick="filterByCategory('Girl Fashion')" data-cat="Girl Fashion" class="nav-cat-btn hover:bg-white/60 px-3 py-1.5 rounded-xl transition cursor-pointer">
+          Girl Fashion
+        </button>
+        <button onclick="filterByCategory('Baby Basics')" data-cat="Baby Basics" class="nav-cat-btn hover:bg-white/60 px-3 py-1.5 rounded-xl transition cursor-pointer">
+          Baby &amp; Onesies
+        </button>
+        <button onclick="filterByCategory('Footwear')" data-cat="Footwear" class="nav-cat-btn hover:bg-white/60 px-3 py-1.5 rounded-xl transition cursor-pointer">
+          Footwear
+        </button>
+        <button onclick="filterByCategory('Toys')" data-cat="Toys" class="nav-cat-btn hover:bg-white/60 px-3 py-1.5 rounded-xl transition cursor-pointer">
+          Toys &amp; Plush
+        </button>
+        <button onclick="filterByCategory('Gear & Nursery')" data-cat="Gear & Nursery" class="nav-cat-btn hover:bg-white/60 px-3 py-1.5 rounded-xl transition cursor-pointer">
+          Gear &amp; Nursery
+        </button>
+        <button onclick="filterByCategory('Partywear')" data-cat="Partywear" class="nav-cat-btn hover:bg-white/60 px-3 py-1.5 rounded-xl transition cursor-pointer">
+          Partywear
+        </button>
+        <button onclick="scrollToBoutiques()" class="ml-auto flex items-center gap-1 bg-marbles-lavender text-white px-3 py-1 rounded-full shadow-sm hover:bg-purple-600 transition cursor-pointer">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+          <span>BOUTIQUES</span>
+          <span class="bg-marbles-sunshine text-slate-900 text-[10px] px-1.5 rounded-full font-black">NEW</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========================================================= -->
+  <!-- 5. RAINBOW HERO SCENE WITH HOT AIR BALLOONS & CAROUSEL    -->
+  <!-- ========================================================= -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-sky-200 via-sky-100 to-marbles-cream pt-6 pb-12 sm:pt-10 sm:pb-16">
+    <!-- Decorative Rainbow Arch SVG Background -->
+    <svg class="absolute inset-0 w-full h-full pointer-events-none select-none" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <!-- Sun in top right -->
+      <g transform="translate(1260, 85)">
+        <circle cx="0" cy="0" r="46" fill="#FFD93D" opacity="0.9" />
+        <circle cx="0" cy="0" r="58" fill="#FFD93D" opacity="0.25" />
+      </g>
+
+      <!-- Giant Pastel & Vibrant Rainbow Arch -->
+      <g transform="translate(720, 510)" opacity="0.88">
+        <path d="M-640,0 A640,520 0 0,1 640,0" fill="none" stroke="#FF6B6B" stroke-width="26" />
+        <path d="M-614,0 A614,494 0 0,1 614,0" fill="none" stroke="#FF9F1C" stroke-width="26" />
+        <path d="M-588,0 A588,468 0 0,1 588,0" fill="none" stroke="#FFD93D" stroke-width="26" />
+        <path d="M-562,0 A562,442 0 0,1 562,0" fill="none" stroke="#6BCB77" stroke-width="26" />
+        <path d="M-536,0 A536,416 0 0,1 536,0" fill="none" stroke="#4D96FF" stroke-width="26" />
+        <path d="M-510,0 A510,390 0 0,1 510,0" fill="none" stroke="#9B5DE5" stroke-width="26" />
+      </g>
+
+      <!-- Fluffy Left Cloud -->
+      <g transform="translate(90, 390)" fill="#FFFFFF">
+        <circle cx="40" cy="45" r="42" />
+        <circle cx="95" cy="35" r="52" />
+        <circle cx="155" cy="45" r="44" />
+        <circle cx="205" cy="55" r="34" />
+        <rect x="35" y="45" width="175" height="45" rx="20" />
+      </g>
+
+      <!-- Fluffy Right Cloud -->
+      <g transform="translate(1110, 395)" fill="#FFFFFF">
+        <circle cx="35" cy="50" r="38" />
+        <circle cx="88" cy="34" r="50" />
+        <circle cx="148" cy="42" r="44" />
+        <circle cx="198" cy="52" r="34" />
+        <rect x="30" y="45" width="170" height="45" rx="20" />
+      </g>
+
+      <!-- Top Floating Small Cloud -->
+      <g transform="translate(220, 65)" fill="#FFFFFF" opacity="0.85">
+        <circle cx="25" cy="25" r="22" />
+        <circle cx="52" cy="20" r="28" />
+        <circle cx="82" cy="26" r="20" />
+      </g>
+    </svg>
+
+    <!-- Floating Animated Hot Air Balloons -->
+    <div class="hidden sm:block absolute top-10 left-8 lg:left-16 animate-float-slow pointer-events-none z-10">
+      <svg class="w-20 h-28 drop-shadow-md" viewBox="0 0 80 110">
+        <path d="M40,6 C15,6 8,30 14,50 C18,64 29,72 32,78 L48,78 C51,72 62,64 66,50 C72,30 65,6 40,6 Z" fill="#9B5DE5" stroke="#1E293B" stroke-width="2" />
+        <path d="M40,6 C26,6 22,30 25,50 C27,64 34,72 35,78 L45,78 C46,72 53,64 55,50 C58,30 54,6 40,6 Z" fill="#FFD93D" stroke="#1E293B" stroke-width="1.5" />
+        <path d="M16,32 Q40,40 64,32" fill="none" stroke="#FFF" stroke-width="2" stroke-dasharray="4 3" />
+        <line x1="33" y1="78" x2="35" y2="88" stroke="#78350F" stroke-width="2" />
+        <line x1="47" y1="78" x2="45" y2="88" stroke="#78350F" stroke-width="2" />
+        <rect x="31" y="88" width="18" height="12" rx="3" fill="#F59E0B" stroke="#1E293B" stroke-width="2" />
+      </svg>
+    </div>
+
+    <div class="hidden md:block absolute top-16 right-10 lg:right-20 animate-float-delayed pointer-events-none z-10">
+      <svg class="w-16 h-24 drop-shadow-md" viewBox="0 0 80 110">
+        <path d="M40,6 C15,6 8,30 14,50 C18,64 29,72 32,78 L48,78 C51,72 62,64 66,50 C72,30 65,6 40,6 Z" fill="#6BCB77" stroke="#1E293B" stroke-width="2" />
+        <path d="M40,6 C26,6 22,30 25,50 C27,64 34,72 35,78 L45,78 C46,72 53,64 55,50 C58,30 54,6 40,6 Z" fill="#FF6B6B" stroke="#1E293B" stroke-width="1.5" />
+        <path d="M16,32 Q40,40 64,32" fill="none" stroke="#FFF" stroke-width="2" stroke-dasharray="4 3" />
+        <line x1="33" y1="78" x2="35" y2="88" stroke="#78350F" stroke-width="2" />
+        <line x1="47" y1="78" x2="45" y2="88" stroke="#78350F" stroke-width="2" />
+        <rect x="31" y="88" width="18" height="12" rx="3" fill="#F59E0B" stroke="#1E293B" stroke-width="2" />
+      </svg>
+    </div>
+
+    <!-- Main Hero Interactive Slide Card -->
+    <div class="relative z-20 max-w-6xl mx-auto px-4">
+      <div id="hero-slide-container" class="bg-white/90 backdrop-blur-md rounded-3xl shadow-xl border-4 border-white p-6 sm:p-10 md:p-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-center stitched-dark transition-all duration-500">
+        <!-- Left Content -->
+        <div class="md:col-span-7 text-center md:text-left space-y-4">
+          <div id="hero-badge" class="inline-flex items-center gap-2 bg-marbles-sunshine text-slate-900 font-extrabold text-xs sm:text-sm px-4 py-1.5 rounded-full shadow-sm">
+            <i data-lucide="party-popper" class="w-4 h-4 text-marbles-coral"></i>
+            <span>RAINBOW CARNIVAL SALE • LIMITED TIME</span>
+          </div>
+
+          <h1 id="hero-title" class="font-display text-3xl sm:text-5xl lg:text-6xl font-bold text-slate-900 leading-tight">
+            Flat <span class="text-marbles-coral">40% Off</span> on Cloud-Soft Organic Wear!
+          </h1>
+
+          <p id="hero-subtitle" class="text-slate-600 text-base sm:text-lg font-semibold max-w-xl mx-auto md:mx-0">
+            Playful stitched prints, breathable 100% GOTS organic cotton, and sky-high comfort for your little dreamers aged 0–8 years.
+          </p>
+
+          <div class="pt-2 flex flex-wrap items-center justify-center md:justify-start gap-3">
+            <button
+              id="hero-cta-primary"
+              onclick="heroActionPrimary()"
+              class="bg-marbles-coral hover:bg-rose-500 text-white font-display font-semibold text-base sm:text-lg px-7 py-3.5 rounded-full shadow-lg shadow-rose-200 hover:-translate-y-0.5 transition flex items-center gap-2 cursor-pointer"
+            >
+              <span>Shop New Arrivals</span>
+              <i data-lucide="arrow-right" class="w-5 h-5"></i>
+            </button>
+            <button
+              onclick="scrollToBoutiques()"
+              class="bg-sky-100 hover:bg-sky-200 text-sky-900 font-extrabold text-sm sm:text-base px-6 py-3.5 rounded-full transition cursor-pointer"
+            >
+              Explore Boutiques
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Visual Illustration / Product Showcase -->
+        <div class="md:col-span-5 flex justify-center">
+          <div id="hero-visual" class="relative w-64 h-64 sm:w-72 sm:h-72 rounded-3xl bg-gradient-to-br from-amber-100 via-rose-100 to-sky-100 p-4 flex items-center justify-center shadow-inner border-2 border-dashed border-amber-300">
+            <img
+              id="hero-image"
+              src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=600&q=80"
+              onerror="this.src='https://placehold.co/500x500/FFD93D/1E293B?text=Marbles+Rainbow+Collection'"
+              alt="Happy Kids in Marbles Clothing"
+              class="w-full h-full object-cover rounded-2xl shadow-md"
+            />
+            <!-- Floating Discount Sticker -->
+            <div class="absolute -top-4 -right-4 bg-marbles-mint text-white font-display font-bold text-sm sm:text-base px-4 py-2 rounded-2xl shadow-lg rotate-6 border-2 border-white">
+              Starting ₹299!
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Carousel Controls -->
+      <div class="flex items-center justify-center gap-3 mt-5">
+        <button onclick="prevHeroSlide()" class="p-2 rounded-full bg-white hover:bg-amber-100 text-slate-700 shadow-sm transition cursor-pointer" aria-label="Previous slide">
+          <i data-lucide="chevron-left" class="w-5 h-5"></i>
+        </button>
+        <div id="hero-dots" class="flex items-center gap-2">
+          <button onclick="setHeroSlide(0)" class="hero-dot w-7 h-2.5 rounded-full bg-marbles-coral transition-all cursor-pointer"></button>
+          <button onclick="setHeroSlide(1)" class="hero-dot w-2.5 h-2.5 rounded-full bg-slate-300 transition-all cursor-pointer"></button>
+          <button onclick="setHeroSlide(2)" class="hero-dot w-2.5 h-2.5 rounded-full bg-slate-300 transition-all cursor-pointer"></button>
+        </div>
+        <button onclick="nextHeroSlide()" class="p-2 rounded-full bg-white hover:bg-amber-100 text-slate-700 shadow-sm transition cursor-pointer" aria-label="Next slide">
+          <i data-lucide="chevron-right" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 6. SHOP BY AGE QUICK-FILTER CIRCLES (FirstCry Signature)  -->
+  <!-- ========================================================= -->
+  <section class="max-w-7xl mx-auto px-4 py-8">
+    <div class="flex items-center justify-between mb-5">
+      <div>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 flex items-center gap-2">
+          <span>Shop by Little Age</span>
+          <span class="text-xl">🎈</span>
+        </h2>
+        <p class="text-sm text-slate-500 font-semibold">Tap an age group to filter outfits tailored for their milestone</p>
+      </div>
+      <button id="clear-age-btn" onclick="filterByAge('All')" class="hidden text-xs sm:text-sm font-extrabold text-marbles-coral hover:underline cursor-pointer">
+        Show All Ages ✕
+      </button>
+    </div>
+
+    <div class="grid grid-cols-4 sm:grid-cols-8 gap-3 sm:gap-4" id="age-circles-grid">
+      <!-- Populated dynamically by JS for interactive active states -->
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 7. FEATURED BOUTIQUES GRID (FirstCry Style Collections)   -->
+  <!-- ========================================================= -->
+  <section id="boutiques-section" class="max-w-7xl mx-auto px-4 py-8">
+    <div class="text-center max-w-2xl mx-auto mb-8">
+      <span class="inline-block bg-purple-100 text-marbles-lavender font-extrabold text-xs px-3 py-1 rounded-full mb-2">CURATED WITH LOVE</span>
+      <h2 class="font-display text-2xl sm:text-4xl font-bold text-slate-900">Premium Marbles Boutiques</h2>
+      <p class="text-slate-500 font-semibold text-sm sm:text-base mt-1">Hand-stitched collections inspired by clouds, rainbows, and childhood adventures</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <!-- Boutique Card 1 -->
+      <div onclick="filterByCategory('Baby Basics')" class="group cursor-pointer rounded-3xl bg-gradient-to-b from-rose-100 to-rose-50 border-2 border-rose-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+        <div class="h-44 overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1522771930-78848d9293e8?auto=format&fit=crop&w=600&q=80" onerror="this.src='https://placehold.co/600x400/FF6B6B/FFFFFF?text=Organic+Cloud+Onesies'" alt="Organic Cloud Onesies" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <span class="absolute top-3 left-3 bg-marbles-coral text-white text-xs font-extrabold px-3 py-1 rounded-full shadow">UP TO 45% OFF</span>
+        </div>
+        <div class="p-4 text-center">
+          <h3 class="font-display text-xl font-bold text-slate-900">Cloud-Soft Rompers</h3>
+          <p class="text-xs text-slate-600 font-semibold mt-1">100% Organic Cotton • 0–24 Months</p>
+          <span class="mt-3 inline-flex items-center gap-1 text-xs font-extrabold text-marbles-coral group-hover:translate-x-1 transition">
+            Explore Boutique <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </div>
+      </div>
+
+      <!-- Boutique Card 2 -->
+      <div onclick="filterByCategory('Girl Fashion')" class="group cursor-pointer rounded-3xl bg-gradient-to-b from-amber-100 to-amber-50 border-2 border-amber-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+        <div class="h-44 overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?auto=format&fit=crop&w=600&q=80" onerror="this.src='https://placehold.co/600x400/FFD93D/1E293B?text=Rainbow+Twirl+Dresses'" alt="Rainbow Twirl Dresses" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <span class="absolute top-3 left-3 bg-marbles-peach text-white text-xs font-extrabold px-3 py-1 rounded-full shadow">FLAT 40% OFF</span>
+        </div>
+        <div class="p-4 text-center">
+          <h3 class="font-display text-xl font-bold text-slate-900">Rainbow Twirl Dresses</h3>
+          <p class="text-xs text-slate-600 font-semibold mt-1">Stitched Ruffles &amp; Sunflowers • 1–8 Yrs</p>
+          <span class="mt-3 inline-flex items-center gap-1 text-xs font-extrabold text-amber-700 group-hover:translate-x-1 transition">
+            Explore Boutique <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </div>
+      </div>
+
+      <!-- Boutique Card 3 -->
+      <div onclick="filterByCategory('Boy Fashion')" class="group cursor-pointer rounded-3xl bg-gradient-to-b from-sky-100 to-sky-50 border-2 border-sky-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+        <div class="h-44 overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&w=600&q=80" onerror="this.src='https://placehold.co/600x400/4D96FF/FFFFFF?text=Sky+Explorer+Tees'" alt="Sky Explorer Tees" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <span class="absolute top-3 left-3 bg-marbles-sky text-white text-xs font-extrabold px-3 py-1 rounded-full shadow">BUY 2 GET 1</span>
+        </div>
+        <div class="p-4 text-center">
+          <h3 class="font-display text-xl font-bold text-slate-900">Sky Explorer Sets</h3>
+          <p class="text-xs text-slate-600 font-semibold mt-1">Balloon Appliqué Tees &amp; Dungarees</p>
+          <span class="mt-3 inline-flex items-center gap-1 text-xs font-extrabold text-marbles-sky group-hover:translate-x-1 transition">
+            Explore Boutique <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </div>
+      </div>
+
+      <!-- Boutique Card 4 -->
+      <div onclick="filterByCategory('Footwear')" class="group cursor-pointer rounded-3xl bg-gradient-to-b from-emerald-100 to-emerald-50 border-2 border-emerald-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+        <div class="h-44 overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=600&q=80" onerror="this.src='https://placehold.co/600x400/6BCB77/FFFFFF?text=First+Step+Sneakers'" alt="First Step Sneakers" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <span class="absolute top-3 left-3 bg-marbles-mint text-white text-xs font-extrabold px-3 py-1 rounded-full shadow">NEW LAUNCH</span>
+        </div>
+        <div class="p-4 text-center">
+          <h3 class="font-display text-xl font-bold text-slate-900">First-Step Booties</h3>
+          <p class="text-xs text-slate-600 font-semibold mt-1">Anti-Skid &amp; Featherlight • 0–6 Yrs</p>
+          <span class="mt-3 inline-flex items-center gap-1 text-xs font-extrabold text-emerald-700 group-hover:translate-x-1 transition">
+            Explore Boutique <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 8. INTERACTIVE PRODUCT CATALOG GRID                       -->
+  <!-- ========================================================= -->
+  <section id="catalog-section" class="max-w-7xl mx-auto px-4 py-8">
+    <!-- Filter & Sort Header Bar -->
+    <div class="bg-white rounded-3xl p-4 sm:p-6 shadow-sm border border-amber-100 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div>
+        <div class="flex flex-wrap items-center gap-2">
+          <h2 id="catalog-heading" class="font-display text-2xl sm:text-3xl font-bold text-slate-900">All Marbles Favorites</h2>
+          <span id="product-count-pill" class="bg-amber-100 text-amber-800 text-xs font-extrabold px-3 py-1 rounded-full">12 Items</span>
+        </div>
+        <p id="active-filters-label" class="text-xs sm:text-sm text-slate-500 font-semibold mt-1">Showing all categories &amp; age groups</p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <!-- Sort Dropdown -->
+        <div class="flex items-center gap-2">
+          <label for="sort-select" class="text-xs font-extrabold text-slate-500 uppercase">Sort by:</label>
+          <select
+            id="sort-select"
+            onchange="handleSort(this.value)"
+            class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold text-slate-700 focus:outline-none focus:border-marbles-sky cursor-pointer"
+          >
+            <option value="featured">Popularity</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="discount">Biggest Discount</option>
+          </select>
+        </div>
+
+        <button
+          onclick="resetFilters()"
+          class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-extrabold px-4 py-2 rounded-xl transition cursor-pointer"
+        >
+          Reset Filters
+        </button>
+      </div>
+    </div>
+
+    <!-- Product Cards Grid -->
+    <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Products rendered dynamically via JS -->
+    </div>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="hidden text-center py-16 bg-white rounded-3xl border-2 border-dashed border-amber-200">
+      <div class="text-5xl mb-3">🎈</div>
+      <h3 class="font-display text-2xl font-bold text-slate-800">No outfits floated up for that filter!</h3>
+      <p class="text-slate-500 font-semibold text-sm mt-1">Try clearing your age or search filter to see our colorful collection.</p>
+      <button onclick="resetFilters()" class="mt-4 bg-marbles-coral text-white font-extrabold px-6 py-2.5 rounded-full shadow hover:bg-rose-500 transition cursor-pointer">
+        Show All Outfits
+      </button>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 9. TRUST BADGES & PARENT LOVE STRIP                       -->
+  <!-- ========================================================= -->
+  <section class="max-w-7xl mx-auto px-4 py-8">
+    <div class="bg-gradient-to-r from-sky-50 via-amber-50 to-rose-50 rounded-3xl p-6 sm:p-8 border-2 border-dashed border-amber-300 grid grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="flex items-center gap-3.5">
+        <div class="w-12 h-12 rounded-2xl bg-marbles-mint/20 text-emerald-600 flex items-center justify-center shrink-0">
+          <i data-lucide="leaf" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-slate-900 text-base">100% Organic Cotton</h4>
+          <p class="text-xs text-slate-500 font-semibold">AZO-free dyes &amp; soft seams</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3.5">
+        <div class="w-12 h-12 rounded-2xl bg-marbles-sky/20 text-sky-600 flex items-center justify-center shrink-0">
+          <i data-lucide="truck" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-slate-900 text-base">Free Express Shipping</h4>
+          <p class="text-xs text-slate-500 font-semibold">On orders above ₹699</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3.5">
+        <div class="w-12 h-12 rounded-2xl bg-marbles-sunshine/40 text-amber-700 flex items-center justify-center shrink-0">
+          <i data-lucide="refresh-ccw" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-slate-900 text-base">30-Day Easy Returns</h4>
+          <p class="text-xs text-slate-500 font-semibold">Instant size exchanges</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3.5">
+        <div class="w-12 h-12 rounded-2xl bg-marbles-coral/20 text-rose-600 flex items-center justify-center shrink-0">
+          <i data-lucide="shield-check" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-slate-900 text-base">2M+ Happy Parents</h4>
+          <p class="text-xs text-slate-500 font-semibold">4.9★ Rated Kids Brand</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 10. PLAYFUL FOOTER                                        -->
+  <!-- ========================================================= -->
+  <footer class="bg-slate-900 text-slate-300 mt-10 pt-12 pb-8 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-800">
+      <!-- Brand Column -->
+      <div class="space-y-3">
+        <div class="flex items-center gap-2">
+          <span class="font-display text-2xl font-bold tracking-wide">
+            <span class="text-marbles-coral">M</span><span class="text-marbles-sunshine">A</span><span class="text-marbles-sky">R</span><span class="text-marbles-mint">B</span><span class="text-marbles-lavender">L</span><span class="text-marbles-peach">E</span><span class="text-pink-400">S</span>
+          </span>
+          <span class="text-xl">🎈</span>
+        </div>
+        <p class="text-sm text-slate-400 leading-relaxed">
+          Crafting joyful, rainbow-inspired organic clothing for babies, toddlers, and kids. Stitched with love for every little milestone.
+        </p>
+        <div class="flex items-center gap-3 pt-2">
+          <button onclick="showToast('Following @MarblesClothing on Instagram!')" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-marbles-coral text-white flex items-center justify-center transition cursor-pointer">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+          </button>
+          <button onclick="showToast('Visiting Marbles Clothing on Facebook!')" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-marbles-sky text-white flex items-center justify-center transition cursor-pointer">
+            <i data-lucide="facebook" class="w-4 h-4"></i>
+          </button>
+          <button onclick="showToast('Watching Marbles Lookbooks on YouTube!')" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-marbles-sunshine hover:text-slate-900 text-white flex items-center justify-center transition cursor-pointer">
+            <i data-lucide="youtube" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Categories -->
+      <div>
+        <h4 class="font-display text-white font-bold text-lg mb-3">Shop Categories</h4>
+        <ul class="space-y-2 text-sm font-semibold">
+          <li><button onclick="filterByCategory('Boy Fashion')" class="hover:text-marbles-sunshine transition cursor-pointer">Boy Fashion (0–8Y)</button></li>
+          <li><button onclick="filterByCategory('Girl Fashion')" class="hover:text-marbles-sunshine transition cursor-pointer">Girl Fashion (0–8Y)</button></li>
+          <li><button onclick="filterByCategory('Baby Basics')" class="hover:text-marbles-sunshine transition cursor-pointer">Organic Baby Onesies</button></li>
+          <li><button onclick="filterByCategory('Footwear')" class="hover:text-marbles-sunshine transition cursor-pointer">First-Step Footwear</button></li>
+          <li><button onclick="filterByCategory('Toys')" class="hover:text-marbles-sunshine transition cursor-pointer">Soft Plush &amp; Wooden Toys</button></li>
+        </ul>
+      </div>
+
+      <!-- Customer Care -->
+      <div>
+        <h4 class="font-display text-white font-bold text-lg mb-3">Parent Care</h4>
+        <ul class="space-y-2 text-sm font-semibold">
+          <li><button onclick="showToast('Size Guide: All Marbles outfits are true-to-age with room to grow!')" class="hover:text-marbles-sunshine transition cursor-pointer">Kids Size Chart</button></li>
+          <li><button onclick="showToast('Track Order: Enter your tracking code in your email confirmation.')" class="hover:text-marbles-sunshine transition cursor-pointer">Track Your Parcel</button></li>
+          <li><button onclick="showToast('30-Day Hassle-Free Return & Exchange Policy')" class="hover:text-marbles-sunshine transition cursor-pointer">Returns &amp; Exchanges</button></li>
+          <li><button onclick="openPincodeModal()" class="hover:text-marbles-sunshine transition cursor-pointer">Check Delivery Pincode</button></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div>
+        <h4 class="font-display text-white font-bold text-lg mb-3">Join the Rainbow Club</h4>
+        <p class="text-sm text-slate-400 mb-3">Get ₹300 off your first order &amp; early access to new collections!</p>
+        <form onsubmit="handleNewsletter(event)" class="flex gap-2">
+          <input
+            type="email"
+            required
+            placeholder="Parent's email address"
+            class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-sm text-white focus:outline-none focus:border-marbles-sunshine"
+          />
+          <button type="submit" class="bg-marbles-sunshine hover:bg-amber-300 text-slate-900 font-extrabold px-4 py-2.5 rounded-xl text-sm shrink-0 transition cursor-pointer">
+            Join
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
+      <p>© 2026 Marbles Clothing Pvt. Ltd. All Rights Reserved. Made with 🌈 for Kids.</p>
+      <p>100% Secure Payments • UPI • Cards • NetBanking • COD</p>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- 11. SLIDE-OUT SHOPPING CART & WISHLIST DRAWERS            -->
+  <!-- ========================================================= -->
+  <div id="drawer-backdrop" onclick="closeAllDrawers()" class="fixed inset-0 bg-slate-900/50 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+
+  <!-- Shopping Cart Drawer -->
+  <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="p-4 sm:p-5 bg-gradient-to-r from-marbles-sunshine to-amber-300 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <i data-lucide="shopping-bag" class="w-5 h-5 text-slate-900"></i>
+        <h3 class="font-display text-xl font-bold text-slate-900">My Marbles Bag</h3>
+        <span id="drawer-cart-count" class="bg-slate-900 text-white text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
+      </div>
+      <button onclick="closeAllDrawers()" class="p-1.5 rounded-full bg-white/70 hover:bg-white text-slate-900 transition cursor-pointer">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Free Shipping Progress Bar -->
+    <div class="bg-sky-50 px-4 py-2.5 border-b border-sky-100 text-xs font-bold text-sky-900">
+      <p id="shipping-progress-text">Add ₹699 more for FREE Express Shipping! 🎈</p>
+      <div class="w-full h-2 bg-sky-200 rounded-full mt-1.5 overflow-hidden">
+        <div id="shipping-progress-bar" class="h-full bg-marbles-sky transition-all duration-300" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <!-- Cart Items List -->
+    <div id="cart-items-container" class="flex-1 overflow-y-auto p-4 space-y-3">
+      <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Cart Footer & Promo Code -->
+    <div id="cart-footer" class="border-t border-slate-200 p-4 bg-slate-50 space-y-3 hidden">
+      <!-- Promo Input -->
+      <div class="flex gap-2">
+        <input
+          type="text"
+          id="promo-input"
+          placeholder="Promo code (try MARBLES20)"
+          class="flex-1 px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold uppercase focus:outline-none focus:border-marbles-sky"
+        />
+        <button onclick="applyPromoCode()" class="bg-slate-800 hover:bg-slate-700 text-white text-xs font-extrabold px-4 py-2 rounded-xl transition cursor-pointer">
+          Apply
+        </button>
+      </div>
+      <p id="promo-status" class="text-xs font-bold text-emerald-600 hidden"></p>
+
+      <!-- Totals -->
+      <div class="space-y-1 text-sm">
+        <div class="flex justify-between text-slate-500 font-semibold">
+          <span>Bag Subtotal</span>
+          <span id="cart-subtotal">₹0</span>
+        </div>
+        <div id="promo-discount-row" class="flex justify-between text-emerald-600 font-bold hidden">
+          <span>Promo Discount (20%)</span>
+          <span id="cart-promo-discount">-₹0</span>
+        </div>
+        <div class="flex justify-between text-slate-500 font-semibold">
+          <span>Shipping</span>
+          <span id="cart-shipping" class="text-emerald-600 font-bold">FREE</span>
+        </div>
+        <div class="flex justify-between text-base font-extrabold text-slate-900 pt-2 border-t border-slate-200">
+          <span>Total Payable</span>
+          <span id="cart-total">₹0</span>
+        </div>
+      </div>
+
+      <button onclick="checkoutOrder()" class="w-full bg-marbles-coral hover:bg-rose-500 text-white font-display font-bold text-lg py-3 rounded-2xl shadow-lg shadow-rose-200 transition flex items-center justify-center gap-2 cursor-pointer">
+        <span>Place Order Safely</span>
+        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Wishlist Drawer -->
+  <aside id="wishlist-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="p-4 sm:p-5 bg-gradient-to-r from-rose-400 to-marbles-coral text-white flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <i data-lucide="heart" class="w-5 h-5 fill-white"></i>
+        <h3 class="font-display text-xl font-bold">My Shortlist</h3>
+      </div>
+      <button onclick="closeAllDrawers()" class="p-1.5 rounded-full bg-white/20 hover:bg-white/30 text-white transition cursor-pointer">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+    <div id="wishlist-items-container" class="flex-1 overflow-y-auto p-4 space-y-3">
+      <!-- Rendered dynamically -->
+    </div>
+  </aside>
+
+  <!-- ========================================================= -->
+  <!-- 12. QUICK VIEW PRODUCT MODAL                              -->
+  <!-- ========================================================= -->
+  <div id="quickview-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs">
+    <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border-4 border-amber-100 relative animate-fade-in">
+      <button onclick="closeQuickView()" class="absolute top-4 right-4 z-10 p-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 cursor-pointer">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div id="quickview-content" class="grid grid-cols-1 md:grid-cols-2">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 13. PINCODE SELECTOR MODAL                                -->
+  <!-- ========================================================= -->
+  <div id="pincode-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border-2 border-amber-200 text-center space-y-4">
+      <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center mx-auto">
+        <i data-lucide="map-pin" class="w-6 h-6"></i>
+      </div>
+      <h3 class="font-display text-xl font-bold text-slate-900">Check Delivery Speed</h3>
+      <p class="text-xs text-slate-500 font-semibold">Enter your 6-digit Indian Pincode for express delivery estimates</p>
+      <form onsubmit="savePincode(event)" class="space-y-3">
+        <input
+          type="text"
+          id="pincode-input"
+          maxlength="6"
+          pattern="[0-9]{6}"
+          required
+          placeholder="e.g. 411018 or 400001"
+          class="w-full px-4 py-2.5 rounded-xl border-2 border-slate-200 text-center font-extrabold tracking-widest text-slate-800 focus:outline-none focus:border-marbles-sky"
+        />
+        <div class="flex gap-2">
+          <button type="button" onclick="closePincodeModal()" class="flex-1 py-2.5 rounded-xl bg-slate-100 text-slate-700 font-bold text-sm cursor-pointer">Cancel</button>
+          <button type="submit" class="flex-1 py-2.5 rounded-xl bg-marbles-sky text-white font-extrabold text-sm cursor-pointer">Update</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 14. TOAST NOTIFICATION BANNER                             -->
+  <!-- ========================================================= -->
+  <div id="toast-container" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none flex flex-col items-center gap-2"></div>
+
+  <!-- ========================================================= -->
+  <!-- JAVASCRIPT APPLICATION LOGIC                              -->
+  <!-- ========================================================= -->
+  <script>
+    // 1. PRODUCT CATALOG DATA (Marbles Clothing)
+    const PRODUCTS = [
+      {
+        id: 1,
+        name: "Rainbow Stitched Organic Cotton Frock",
+        brand: "Marbles Sunshine",
+        category: "Girl Fashion",
+        ageGroups: ["1-2Y", "2-4Y", "4-6Y"],
+        sizes: ["1-2Y", "2-4Y", "4-6Y"],
+        price: 649,
+        mrp: 1099,
+        rating: 4.9,
+        reviews: 342,
+        badge: "BESTSELLER",
+        badgeColor: "bg-marbles-coral",
+        image: "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?auto=format&fit=crop&w=600&q=80",
+        description: "Soft-spun 100% organic cotton frock featuring hand-stitched rainbow pockets and breathable flutter sleeves."
+      },
+      {
+        id: 2,
+        name: "Hot Air Balloon Appliqué Romper",
+        brand: "Marbles Cloud9",
+        category: "Baby Basics",
+        ageGroups: ["0-3M", "3-6M", "6-12M"],
+        sizes: ["0-3M", "3-6M", "6-12M"],
+        price: 449,
+        mrp: 799,
+        rating: 4.8,
+        reviews: 518,
+        badge: "ORGANIC",
+        badgeColor: "bg-marbles-mint",
+        image: "https://images.unsplash.com/photo-1522771930-78848d9293e8?auto=format&fit=crop&w=600&q=80",
+        description: "Ultra-gentle snap-button romper with embroidered hot air balloon motif. Nickel-free snaps for easy diaper changes."
+      },
+      {
+        id: 3,
+        name: "Sky Explorer Denim Dungaree & Tee Set",
+        brand: "Marbles LittleCrew",
+        category: "Boy Fashion",
+        ageGroups: ["1-2Y", "2-4Y", "4-6Y"],
+        sizes: ["1-2Y", "2-4Y", "4-6Y"],
+        price: 899,
+        mrp: 1499,
+        rating: 4.9,
+        reviews: 276,
+        badge: "40% OFF",
+        badgeColor: "bg-marbles-sky",
+        image: "https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&w=600&q=80",
+        description: "Featherlight stretch denim dungarees paired with a sunny yellow striped tee for all-day playground adventures."
+      },
+      {
+        id: 4,
+        name: "Cloud-Bounce Velcro First-Step Sneakers",
+        brand: "Marbles Steps",
+        category: "Footwear",
+        ageGroups: ["6-12M", "1-2Y", "2-4Y"],
+        sizes: ["6-12M", "1-2Y", "2-4Y"],
+        price: 599,
+        mrp: 999,
+        rating: 4.7,
+        reviews: 189,
+        badge: "ANTI-SKID",
+        badgeColor: "bg-marbles-lavender",
+        image: "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=600&q=80",
+        description: "Cushioned memory-foam insole with easy dual-velcro straps and flexible anti-skid rubber soles."
+      },
+      {
+        id: 5,
+        name: "Pastel Bunting Knit Cardigan Sweater",
+        brand: "Marbles Cozy",
+        category: "Girl Fashion",
+        ageGroups: ["2-4Y", "4-6Y", "6-8Y"],
+        sizes: ["2-4Y", "4-6Y", "6-8Y"],
+        price: 799,
+        mrp: 1299,
+        rating: 4.8,
+        reviews: 164,
+        badge: "NEW ARRIVAL",
+        badgeColor: "bg-marbles-peach",
+        image: "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=600&q=80",
+        description: "Chunky cotton-knit cardigan adorned with colorful stitched triangle bunting flags across the chest."
+      },
+      {
+        id: 6,
+        name: "Sunshine Dino Graphic Tee & Shorts",
+        brand: "Marbles Play",
+        category: "Boy Fashion",
+        ageGroups: ["2-4Y", "4-6Y", "6-8Y", "8+Y"],
+        sizes: ["2-4Y", "4-6Y", "6-8Y", "8+Y"],
+        price: 499,
+        mrp: 899,
+        rating: 4.6,
+        reviews: 410,
+        badge: "VALUE COMBO",
+        badgeColor: "bg-marbles-coral",
+        image: "https://images.unsplash.com/photo-1519457431-44ccd64a579b?auto=format&fit=crop&w=600&q=80",
+        description: "Combed bio-washed cotton t-shirt with playful dino patch and soft elastic-waist twill shorts."
+      },
+      {
+        id: 7,
+        name: "Pack of 3 Rainbow Muslin Swaddle Wraps",
+        brand: "Marbles Cloud9",
+        category: "Baby Basics",
+        ageGroups: ["0-3M", "3-6M"],
+        sizes: ["0-3M", "3-6M"],
+        price: 549,
+        mrp: 999,
+        rating: 4.9,
+        reviews: 625,
+        badge: "TOP RATED",
+        badgeColor: "bg-marbles-mint",
+        image: "https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=600&q=80",
+        description: "Ultra-breathable bamboo-cotton muslin swaddles in hot air balloon, rainbow, and cloud prints."
+      },
+      {
+        id: 8,
+        name: "Cuddle Bear Organic Plush Toy",
+        brand: "Marbles Toys",
+        category: "Toys",
+        ageGroups: ["0-3M", "3-6M", "6-12M", "1-2Y", "2-4Y"],
+        sizes: ["One Size"],
+        price: 399,
+        mrp: 699,
+        rating: 4.9,
+        reviews: 294,
+        badge: "BABY SAFE",
+        badgeColor: "bg-marbles-sky",
+        image: "https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=600&q=80",
+        description: "Hypoallergenic knitted teddy bear wearing a tiny stitched Marbles rainbow scarf."
+      },
+      {
+        id: 9,
+        name: "Stardust Tulle Birthday Party Gown",
+        brand: "Marbles Royal",
+        category: "Partywear",
+        ageGroups: ["1-2Y", "2-4Y", "4-6Y", "6-8Y"],
+        sizes: ["1-2Y", "2-4Y", "4-6Y", "6-8Y"],
+        price: 1299,
+        mrp: 2199,
+        rating: 4.9,
+        reviews: 152,
+        badge: "PARTY EDIT",
+        badgeColor: "bg-marbles-lavender",
+        image: "https://images.unsplash.com/photo-1566454544259-f4b94c3d758c?auto=format&fit=crop&w=600&q=80",
+        description: "Soft cotton-lined layered tulle dress with pastel satin bow and itch-free seams for magical birthdays."
+      },
+      {
+        id: 10,
+        name: "Little Gentleman Bow-Tie Waistcoat Set",
+        brand: "Marbles Royal",
+        category: "Partywear",
+        ageGroups: ["1-2Y", "2-4Y", "4-6Y", "6-8Y"],
+        sizes: ["1-2Y", "2-4Y", "4-6Y", "6-8Y"],
+        price: 1149,
+        mrp: 1899,
+        rating: 4.8,
+        reviews: 138,
+        badge: "FESTIVE",
+        badgeColor: "bg-marbles-peach",
+        image: "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=600&q=80",
+        description: "Crisp white cotton shirt, tailored sky-blue waistcoat, trousers, and detachable polka bow-tie."
+      },
+      {
+        id: 11,
+        name: "Rainbow Cloud Nursery Crib Bumper & Quilt",
+        brand: "Marbles Nest",
+        category: "Gear & Nursery",
+        ageGroups: ["0-3M", "3-6M", "6-12M", "1-2Y"],
+        sizes: ["Standard Crib"],
+        price: 1499,
+        mrp: 2499,
+        rating: 4.8,
+        reviews: 97,
+        badge: "40% OFF",
+        badgeColor: "bg-marbles-mint",
+        image: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=600&q=80",
+        description: "Plush reversible baby quilt and pillow set featuring quilted rainbows and fluffy cloud appliqués."
+      },
+      {
+        id: 12,
+        name: "Comfy Everyday Cotton Joggers (Pack of 2)",
+        brand: "Marbles Play",
+        category: "Boy Fashion",
+        ageGroups: ["2-4Y", "4-6Y", "6-8Y", "8+Y"],
+        sizes: ["2-4Y", "4-6Y", "6-8Y", "8+Y"],
+        price: 599,
+        mrp: 999,
+        rating: 4.7,
+        reviews: 230,
+        badge: "SUPER SAVER",
+        badgeColor: "bg-marbles-coral",
+        image: "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=600&q=80",
+        description: "Two-pack loop-knit joggers in coral and navy with contrast stitched drawstrings."
+      }
+    ];
+
+    // Age Groups Configuration
+    const AGE_GROUPS = [
+      { label: "0-3M", sub: "Newborn", color: "from-rose-200 to-rose-100 border-rose-300", icon: "👶" },
+      { label: "3-6M", sub: "Infant", color: "from-amber-200 to-amber-100 border-amber-300", icon: "🍼" },
+      { label: "6-12M", sub: "Crawler", color: "from-yellow-200 to-yellow-100 border-yellow-300", icon: "🧸" },
+      { label: "1-2Y", sub: "Toddler", color: "from-emerald-200 to-emerald-100 border-emerald-300", icon: "🎈" },
+      { label: "2-4Y", sub: "Little Kid", color: "from-sky-200 to-sky-100 border-sky-300", icon: "🚀" },
+      { label: "4-6Y", sub: "Playful", color: "from-indigo-200 to-indigo-100 border-indigo-300", icon: "🎨" },
+      { label: "6-8Y", sub: "Junior", color: "from-purple-200 to-purple-100 border-purple-300", icon: "🌈" },
+      { label: "8+Y", sub: "Big Kid", color: "from-pink-200 to-pink-100 border-pink-300", icon: "⭐" },
+    ];
+
+    // Hero Slides Data
+    const HERO_SLIDES = [
+      {
+        badge: "RAINBOW CARNIVAL SALE • LIMITED TIME",
+        title: `Flat <span class="text-marbles-coral">40% Off</span> on Cloud-Soft Organic Wear!`,
+        subtitle: "Playful stitched prints, breathable 100% GOTS organic cotton, and sky-high comfort for your little dreamers aged 0–8 years.",
+        cta: "Shop New Arrivals",
+        category: "All",
+        image: "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=600&q=80",
+        sticker: "Starting ₹299!"
+      },
+      {
+        badge: "NEWBORN & INFANT ESSENTIALS",
+        title: `Featherlight <span class="text-marbles-sky">Organic Rompers</span> & Swaddles`,
+        subtitle: "Zero itchy tags, AZO-free rainbow dyes, and cloud-soft seams crafted specially for delicate newborn skin.",
+        cta: "Shop Baby Basics",
+        category: "Baby Basics",
+        image: "https://images.unsplash.com/photo-1522771930-78848d9293e8?auto=format&fit=crop&w=600&q=80",
+        sticker: "100% GOTS Cotton"
+      },
+      {
+        badge: "PARTY & FESTIVE BOUTIQUE",
+        title: `Twirl-Ready <span class="text-marbles-lavender">Birthday Outfits</span> & Sets`,
+        subtitle: "Make every celebration picture-perfect with pastel tulle gowns, stitched cardigans, and bow-tie sets.",
+        cta: "Shop Partywear",
+        category: "Partywear",
+        image: "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?auto=format&fit=crop&w=600&q=80",
+        sticker: "Extra 20% Off"
+      }
+    ];
+
+    // Application State
+    let state = {
+      selectedCategory: "All",
+      selectedAge: "All",
+      searchQuery: "",
+      sortBy: "featured",
+      selectedSizes: {}, // productId -> chosen size
+      cart: [], // { product, size, qty }
+      wishlist: [], // productIds
+      promoApplied: false,
+      currentSlide: 0
+    };
+
+    // Initialize selectedSizes defaults
+    PRODUCTS.forEach(p => {
+      state.selectedSizes[p.id] = p.sizes[0];
+    });
+
+    // =========================================================
+    // INITIALIZATION
+    // =========================================================
+    window.addEventListener("DOMContentLoaded", () => {
+      renderAgeCircles();
+      renderProducts();
+      updateBadges();
+      lucide.createIcons();
+
+      // Auto-advance hero carousel every 6 seconds
+      setInterval(() => {
+        nextHeroSlide();
+      }, 6500);
+    });
+
+    // =========================================================
+    // HERO CAROUSEL LOGIC
+    // =========================================================
+    function setHeroSlide(index) {
+      state.currentSlide = index;
+      const slide = HERO_SLIDES[index];
+      document.getElementById("hero-badge").innerHTML = `<i data-lucide="party-popper" class="w-4 h-4 text-marbles-coral"></i><span>${slide.badge}</span>`;
+      document.getElementById("hero-title").innerHTML = slide.title;
+      document.getElementById("hero-subtitle").textContent = slide.subtitle;
+      document.getElementById("hero-cta-primary").innerHTML = `<span>${slide.cta}</span><i data-lucide="arrow-right" class="w-5 h-5"></i>`;
+      document.getElementById("hero-image").src = slide.image;
+      document.querySelector("#hero-visual div").textContent = slide.sticker;
+
+      // Update dots
+      document.querySelectorAll(".hero-dot").forEach((dot, idx) => {
+        if (idx === index) {
+          dot.className = "hero-dot w-7 h-2.5 rounded-full bg-marbles-coral transition-all cursor-pointer";
+        } else {
+          dot.className = "hero-dot w-2.5 h-2.5 rounded-full bg-slate-300 transition-all cursor-pointer";
+        }
+      });
+      lucide.createIcons();
+    }
+
+    function nextHeroSlide() {
+      setHeroSlide((state.currentSlide + 1) % HERO_SLIDES.length);
+    }
+
+    function prevHeroSlide() {
+      setHeroSlide((state.currentSlide - 1 + HERO_SLIDES.length) % HERO_SLIDES.length);
+    }
+
+    function heroActionPrimary() {
+      const cat = HERO_SLIDES[state.currentSlide].category;
+      filterByCategory(cat);
+    }
+
+    // =========================================================
+    // RENDER AGE FILTER CIRCLES
+    // =========================================================
+    function renderAgeCircles() {
+      const container = document.getElementById("age-circles-grid");
+      container.innerHTML = AGE_GROUPS.map(age => {
+        const isActive = state.selectedAge === age.label;
+        return `
+          <button
+            onclick="filterByAge('${age.label}')"
+            class="group flex flex-col items-center p-2.5 sm:p-3 rounded-3xl bg-gradient-to-b ${age.color} border-2 transition-all duration-200 cursor-pointer ${isActive ? 'ring-4 ring-marbles-coral scale-105 shadow-md' : 'hover:-translate-y-1 hover:shadow-sm'}"
+          >
+            <div class="w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-white/90 flex items-center justify-center text-xl sm:text-2xl shadow-xs mb-1.5 group-hover:scale-110 transition">
+              ${age.icon}
+            </div>
+            <span class="font-display font-bold text-xs sm:text-sm text-slate-900">${age.label}</span>
+            <span class="text-[10px] sm:text-xs font-bold text-slate-600">${age.sub}</span>
+          </button>
+        `;
+      }).join("");
+
+      const clearBtn = document.getElementById("clear-age-btn");
+      if (state.selectedAge !== "All") {
+        clearBtn.classList.remove("hidden");
+      } else {
+        clearBtn.classList.add("hidden");
+      }
+    }
+
+    // =========================================================
+    // FILTERING & SORTING HANDLERS
+    // =========================================================
+    function filterByCategory(category) {
+      state.selectedCategory = category;
+
+      // Update active button in nav bar
+      document.querySelectorAll(".nav-cat-btn").forEach(btn => {
+        if (btn.dataset.cat === category) {
+          btn.className = "nav-cat-btn bg-white text-slate-900 px-3 py-1.5 rounded-xl shadow-sm transition cursor-pointer";
+        } else {
+          btn.className = "nav-cat-btn hover:bg-white/60 px-3 py-1.5 rounded-xl transition cursor-pointer";
+        }
+      });
+
+      renderProducts();
+      document.getElementById("catalog-section").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function filterByAge(ageLabel) {
+      state.selectedAge = state.selectedAge === ageLabel ? "All" : ageLabel;
+      renderAgeCircles();
+      renderProducts();
+    }
+
+    function handleSearch(query) {
+      state.searchQuery = query.trim().toLowerCase();
+      renderProducts();
+    }
+
+    function handleSort(sortVal) {
+      state.sortBy = sortVal;
+      renderProducts();
+    }
+
+    function resetFilters(e) {
+      if (e) e.preventDefault();
+      state.selectedCategory = "All";
+      state.selectedAge = "All";
+      state.searchQuery = "";
+      state.sortBy = "featured";
+      document.getElementById("search-input").value = "";
+      document.getElementById("sort-select").value = "featured";
+
+      document.querySelectorAll(".nav-cat-btn").forEach(btn => {
+        btn.className = btn.dataset.cat === "All"
+          ? "nav-cat-btn bg-white text-slate-900 px-3 py-1.5 rounded-xl shadow-sm transition cursor-pointer"
+          : "nav-cat-btn hover:bg-white/60 px-3 py-1.5 rounded-xl transition cursor-pointer";
+      });
+
+      renderAgeCircles();
+      renderProducts();
+    }
+
+    function scrollToBoutiques() {
+      document.getElementById("boutiques-section").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // =========================================================
+    // RENDER PRODUCT CATALOG GRID
+    // =========================================================
+    function renderProducts() {
+      let filtered = PRODUCTS.filter(p => {
+        const matchCat = state.selectedCategory === "All" || p.category === state.selectedCategory;
+        const matchAge = state.selectedAge === "All" || p.ageGroups.includes(state.selectedAge);
+        const matchSearch = !state.searchQuery ||
+          p.name.toLowerCase().includes(state.searchQuery) ||
+          p.category.toLowerCase().includes(state.searchQuery) ||
+          p.brand.toLowerCase().includes(state.searchQuery);
+        return matchCat && matchAge && matchSearch;
+      });
+
+      // Apply Sorting
+      if (state.sortBy === "price-low") {
+        filtered.sort((a, b) => a.price - b.price);
+      } else if (state.sortBy === "price-high") {
+        filtered.sort((a, b) => b.price - a.price);
+      } else if (state.sortBy === "discount") {
+        filtered.sort((a, b) => ((b.mrp - b.price) / b.mrp) - ((a.mrp - a.price) / a.mrp));
+      }
+
+      // Update Headings & Counts
+      document.getElementById("catalog-heading").textContent =
+        state.selectedCategory === "All" ? "All Marbles Favorites" : state.selectedCategory;
+      document.getElementById("product-count-pill").textContent = `${filtered.length} Items`;
+
+      const filterParts = [];
+      if (state.selectedCategory !== "All") filterParts.push(`Category: ${state.selectedCategory}`);
+      if (state.selectedAge !== "All") filterParts.push(`Age: ${state.selectedAge}`);
+      if (state.searchQuery) filterParts.push(`Search: "${state.searchQuery}"`);
+      document.getElementById("active-filters-label").textContent =
+        filterParts.length ? filterParts.join(" • ") : "Showing all categories & age groups";
+
+      const grid = document.getElementById("products-grid");
+      const emptyState = document.getElementById("empty-state");
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      grid.innerHTML = filtered.map(product => {
+        const discountPct = Math.round(((product.mrp - product.price) / product.mrp) * 100);
+        const isWishlisted = state.wishlist.includes(product.id);
+        const currentSize = state.selectedSizes[product.id];
+
+        return `
+          <div class="group bg-white rounded-3xl border-2 border-amber-100 hover:border-marbles-sky shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden">
+            <!-- Image Container -->
+            <div class="relative h-56 bg-amber-50/50 overflow-hidden">
+              <img
+                src="${product.image}"
+                onerror="this.src='https://placehold.co/500x500/FFF3CD/1E293B?text=${encodeURIComponent(product.name)}'"
+                alt="${product.name}"
+                onclick="openQuickView(${product.id})"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500 cursor-pointer"
+              />
+
+              <!-- Top Left Tag -->
+              <span class="absolute top-3 left-3 ${product.badgeColor} text-white text-[11px] font-extrabold px-2.5 py-1 rounded-full shadow-xs">
+                ${product.badge}
+              </span>
+
+              <!-- Wishlist Heart Button -->
+              <button
+                onclick="toggleWishlist(${product.id})"
+                class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 hover:bg-white shadow-sm flex items-center justify-center transition cursor-pointer"
+                aria-label="Shortlist item"
+              >
+                <i data-lucide="heart" class="w-4 h-4 ${isWishlisted ? 'fill-rose-500 text-rose-500' : 'text-slate-500'}"></i>
+              </button>
+
+              <!-- Quick View Overlay Button -->
+              <button
+                onclick="openQuickView(${product.id})"
+                class="absolute bottom-3 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 bg-slate-900/85 hover:bg-slate-900 text-white text-xs font-extrabold px-4 py-1.5 rounded-full transition-all duration-200 cursor-pointer whitespace-nowrap"
+              >
+                Quick View 👁️
+              </button>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-4 flex-1 flex flex-col justify-between space-y-3">
+              <div>
+                <div class="flex items-center justify-between text-xs text-slate-400 font-bold mb-1">
+                  <span>${product.brand}</span>
+                  <span class="flex items-center gap-1 text-amber-500 font-extrabold">
+                    ★ ${product.rating} <span class="text-slate-400 font-semibold">(${product.reviews})</span>
+                  </span>
+                </div>
+                <h3 onclick="openQuickView(${product.id})" class="font-display font-bold text-slate-900 text-base leading-snug hover:text-marbles-sky transition cursor-pointer line-clamp-2">
+                  ${product.name}
+                </h3>
+              </div>
+
+              <!-- Size Selector Pills -->
+              <div>
+                <span class="text-[11px] font-extrabold text-slate-400 uppercase block mb-1">Select Age / Size:</span>
+                <div class="flex flex-wrap gap-1.5">
+                  ${product.sizes.map(sz => `
+                    <button
+                      onclick="selectProductSize(${product.id}, '${sz}')"
+                      class="px-2.5 py-1 rounded-lg text-xs font-extrabold border transition cursor-pointer ${currentSize === sz ? 'bg-marbles-sky text-white border-marbles-sky' : 'bg-slate-50 text-slate-600 border-slate-200 hover:border-marbles-sky'}"
+                    >
+                      ${sz}
+                    </button>
+                  `).join("")}
+                </div>
+              </div>
+
+              <!-- Price & Add to Cart -->
+              <div class="pt-2 border-t border-slate-100 flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-display text-xl font-bold text-slate-900">₹${product.price}</span>
+                    <span class="text-xs text-slate-400 line-through font-bold">₹${product.mrp}</span>
+                  </div>
+                  <span class="text-[11px] font-extrabold text-emerald-600">(${discountPct}% OFF)</span>
+                </div>
+
+                <button
+                  onclick="addToCart(${product.id})"
+                  class="bg-marbles-sunshine hover:bg-amber-300 text-slate-900 font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-2xl shadow-xs hover:shadow transition flex items-center gap-1.5 cursor-pointer"
+                >
+                  <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      lucide.createIcons();
+    }
+
+    function selectProductSize(productId, size) {
+      state.selectedSizes[productId] = size;
+      renderProducts();
+    }
+
+    // =========================================================
+    // QUICK VIEW MODAL
+    // =========================================================
+    function openQuickView(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+      const discountPct = Math.round(((product.mrp - product.price) / product.mrp) * 100);
+      const currentSize = state.selectedSizes[product.id];
+
+      document.getElementById("quickview-content").innerHTML = `
+        <div class="bg-amber-50 h-64 md:h-full">
+          <img
+            src="${product.image}"
+            onerror="this.src='https://placehold.co/500x500/FFD93D/1E293B?text=${encodeURIComponent(product.name)}'"
+            alt="${product.name}"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div class="p-6 flex flex-col justify-between space-y-4">
+          <div>
+            <span class="inline-block ${product.badgeColor} text-white text-xs font-extrabold px-3 py-1 rounded-full mb-2">${product.badge}</span>
+            <h3 class="font-display text-2xl font-bold text-slate-900">${product.name}</h3>
+            <p class="text-xs font-bold text-slate-400 mt-0.5">${product.brand} • ★ ${product.rating} (${product.reviews} Parent Reviews)</p>
+            <p class="text-sm text-slate-600 font-semibold mt-3 leading-relaxed">${product.description}</p>
+          </div>
+
+          <div>
+            <span class="text-xs font-extrabold text-slate-500 uppercase block mb-1.5">Choose Size:</span>
+            <div class="flex flex-wrap gap-2">
+              ${product.sizes.map(sz => `
+                <button
+                  onclick="selectProductSize(${product.id}, '${sz}'); openQuickView(${product.id});"
+                  class="px-3 py-1.5 rounded-xl text-xs font-extrabold border transition cursor-pointer ${currentSize === sz ? 'bg-marbles-sky text-white border-marbles-sky' : 'bg-slate-50 text-slate-700 border-slate-200'}"
+                >
+                  ${sz}
+                </button>
+              `).join("")}
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <div>
+              <span class="font-display text-2xl font-bold text-slate-900">₹${product.price}</span>
+              <span class="text-xs text-slate-400 line-through font-bold ml-1">₹${product.mrp}</span>
+              <span class="block text-xs font-extrabold text-emerald-600">Save ₹${product.mrp - product.price} (${discountPct}% OFF)</span>
+            </div>
+            <button
+              onclick="addToCart(${product.id}); closeQuickView();"
+              class="bg-marbles-coral hover:bg-rose-500 text-white font-display font-bold px-6 py-3 rounded-2xl shadow-md transition cursor-pointer"
+            >
+              Add to Bag 🛍️
+            </button>
+          </div>
+        </div>
+      `;
+
+      const modal = document.getElementById("quickview-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      lucide.createIcons();
+    }
+
+    function closeQuickView() {
+      const modal = document.getElementById("quickview-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    // =========================================================
+    // SHOPPING CART & WISHLIST DRAWER LOGIC
+    // =========================================================
+    function addToCart(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      const size = state.selectedSizes[productId] || product.sizes[0];
+      const existing = state.cart.find(item => item.product.id === productId && item.size === size);
+
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        state.cart.push({ product, size, qty: 1 });
+      }
+
+      updateBadges();
+      renderCartDrawer();
+      showToast(`Added "${product.name}" (${size}) to your bag! 🎈`);
+    }
+
+    function updateCartQty(index, delta) {
+      state.cart[index].qty += delta;
+      if (state.cart[index].qty <= 0) {
+        state.cart.splice(index, 1);
+      }
+      updateBadges();
+      renderCartDrawer();
+    }
+
+    function toggleWishlist(productId) {
+      const idx = state.wishlist.indexOf(productId);
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (idx > -1) {
+        state.wishlist.splice(idx, 1);
+        showToast(`Removed from Shortlist`);
+      } else {
+        state.wishlist.push(productId);
+        showToast(`Saved "${product.name}" to Shortlist! ❤️`);
+      }
+      updateBadges();
+      renderProducts();
+      renderWishlistDrawer();
+    }
+
+    function updateBadges() {
+      const totalItems = state.cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById("cart-badge").textContent = totalItems;
+      document.getElementById("drawer-cart-count").textContent = totalItems;
+      document.getElementById("wishlist-badge").textContent = state.wishlist.length;
+    }
+
+    function renderCartDrawer() {
+      const container = document.getElementById("cart-items-container");
+      const footer = document.getElementById("cart-footer");
+
+      if (state.cart.length === 0) {
+        footer.classList.add("hidden");
+        container.innerHTML = `
+          <div class="text-center py-16 space-y-3">
+            <div class="text-6xl">🧺</div>
+            <h4 class="font-display text-xl font-bold text-slate-800">Your Marbles Bag is Empty</h4>
+            <p class="text-xs text-slate-500 font-semibold max-w-xs mx-auto">Fill it with rainbow frocks, organic rompers, and soft booties for your little one!</p>
+            <button onclick="closeAllDrawers()" class="mt-2 bg-marbles-sunshine text-slate-900 font-extrabold text-sm px-6 py-2.5 rounded-full shadow-xs cursor-pointer">
+              Start Shopping
+            </button>
+          </div>
+        `;
+        updateShippingBar(0);
+        return;
+      }
+
+      footer.classList.remove("hidden");
+      container.innerHTML = state.cart.map((item, idx) => `
+        <div class="flex gap-3 p-3 rounded-2xl bg-amber-50/50 border border-amber-100 items-center">
+          <img
+            src="${item.product.image}"
+            onerror="this.src='https://placehold.co/100x100/FFD93D/1E293B?text=Marbles'"
+            alt="${item.product.name}"
+            class="w-16 h-16 rounded-xl object-cover shrink-0"
+          />
+          <div class="flex-1 min-w-0">
+            <h5 class="font-display font-bold text-sm text-slate-900 truncate">${item.product.name}</h5>
+            <span class="inline-block bg-white border border-slate-200 text-[11px] font-extrabold text-slate-600 px-2 py-0.5 rounded-md mt-0.5">Size: ${item.size}</span>
+            <div class="flex items-center justify-between mt-2">
+              <span class="font-extrabold text-sm text-slate-900">₹${item.product.price * item.qty}</span>
+              <div class="flex items-center gap-2 bg-white rounded-xl border border-slate-200 px-2 py-0.5">
+                <button onclick="updateCartQty(${idx}, -1)" class="text-slate-600 hover:text-marbles-coral font-black text-sm cursor-pointer">−</button>
+                <span class="text-xs font-extrabold w-4 text-center">${item.qty}</span>
+                <button onclick="updateCartQty(${idx}, 1)" class="text-slate-600 hover:text-marbles-mint font-black text-sm cursor-pointer">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join("");
+
+      // Calculate Totals
+      const subtotal = state.cart.reduce((sum, item) => sum + item.product.price * item.qty, 0);
+      const promoDiscount = state.promoApplied ? Math.round(subtotal * 0.2) : 0;
+      const shipping = (subtotal - promoDiscount) >= 699 ? 0 : 49;
+      const total = subtotal - promoDiscount + shipping;
+
+      document.getElementById("cart-subtotal").textContent = `₹${subtotal}`;
+      if (state.promoApplied) {
+        document.getElementById("promo-discount-row").classList.remove("hidden");
+        document.getElementById("cart-promo-discount").textContent = `-₹${promoDiscount}`;
+      } else {
+        document.getElementById("promo-discount-row").classList.add("hidden");
+      }
+      document.getElementById("cart-shipping").textContent = shipping === 0 ? "FREE" : `₹${shipping}`;
+      document.getElementById("cart-total").textContent = `₹${total}`;
+
+      updateShippingBar(subtotal - promoDiscount);
+    }
+
+    function updateShippingBar(amount) {
+      const target = 699;
+      const pct = Math.min(100, Math.round((amount / target) * 100));
+      document.getElementById("shipping-progress-bar").style.width = `${pct}%`;
+      const textEl = document.getElementById("shipping-progress-text");
+      if (amount >= target) {
+        textEl.innerHTML = `🎉 Yay! You've unlocked <strong>FREE Express Shipping!</strong>`;
+      } else {
+        textEl.innerHTML = `Add <strong>₹${target - amount}</strong> more for <strong>FREE Express Shipping!</strong> 🎈`;
+      }
+    }
+
+    function applyPromoCode() {
+      const code = document.getElementById("promo-input").value.trim().toUpperCase();
+      const statusEl = document.getElementById("promo-status");
+      if (code === "MARBLES20") {
+        state.promoApplied = true;
+        statusEl.textContent = "🎉 Code MARBLES20 applied! Extra 20% off unlocked.";
+        statusEl.className = "text-xs font-bold text-emerald-600";
+        statusEl.classList.remove("hidden");
+        renderCartDrawer();
+      } else {
+        statusEl.textContent = "Invalid code. Try MARBLES20 for 20% off!";
+        statusEl.className = "text-xs font-bold text-rose-500";
+        statusEl.classList.remove("hidden");
+      }
+    }
+
+    function checkoutOrder() {
+      state.cart = [];
+      state.promoApplied = false;
+      updateBadges();
+      renderCartDrawer();
+      closeAllDrawers();
+      showToast("🎉 Order Confirmed! Your Marbles rainbow parcel is being packed with love!");
+    }
+
+    function renderWishlistDrawer() {
+      const container = document.getElementById("wishlist-items-container");
+      if (state.wishlist.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-16 space-y-3">
+            <div class="text-5xl">💖</div>
+            <h4 class="font-display text-xl font-bold text-slate-800">No Shortlisted Outfits Yet</h4>
+            <p class="text-xs text-slate-500 font-semibold">Tap the heart icon on any outfit to save it for later!</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = state.wishlist.map(id => {
+        const p = PRODUCTS.find(prod => prod.id === id);
+        return `
+          <div class="flex gap-3 p-3 rounded-2xl bg-rose-50/50 border border-rose-100 items-center">
+            <img src="${p.image}" alt="${p.name}" class="w-16 h-16 rounded-xl object-cover shrink-0" />
+            <div class="flex-1 min-w-0">
+              <h5 class="font-display font-bold text-sm text-slate-900 truncate">${p.name}</h5>
+              <span class="font-extrabold text-sm text-marbles-coral">₹${p.price}</span>
+              <div class="flex gap-2 mt-1.5">
+                <button onclick="addToCart(${p.id}); closeAllDrawers();" class="bg-marbles-sunshine text-slate-900 text-xs font-extrabold px-3 py-1 rounded-lg cursor-pointer">Move to Bag</button>
+                <button onclick="toggleWishlist(${p.id})" class="text-xs font-bold text-slate-400 hover:text-rose-500 cursor-pointer">Remove</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function toggleDrawer(type) {
+      closeAllDrawers();
+      document.getElementById("drawer-backdrop").classList.remove("hidden");
+      if (type === "cart") {
+        renderCartDrawer();
+        document.getElementById("cart-drawer").classList.remove("translate-x-full");
+      } else {
+        renderWishlistDrawer();
+        document.getElementById("wishlist-drawer").classList.remove("translate-x-full");
+      }
+    }
+
+    function closeAllDrawers() {
+      document.getElementById("drawer-backdrop").classList.add("hidden");
+      document.getElementById("cart-drawer").classList.add("translate-x-full");
+      document.getElementById("wishlist-drawer").classList.add("translate-x-full");
+    }
+
+    // =========================================================
+    // PINCODE & UTILITY MODALS
+    // =========================================================
+    function openPincodeModal() {
+      const modal = document.getElementById("pincode-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closePincodeModal() {
+      const modal = document.getElementById("pincode-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function savePincode(e) {
+      e.preventDefault();
+      const pin = document.getElementById("pincode-input").value.trim();
+      const cityMap = { "400": "Mumbai", "411": "Pune", "560": "Bengaluru", "110": "New Delhi", "500": "Hyderabad", "600": "Chennai", "700": "Kolkata" };
+      const city = cityMap[pin.substring(0, 3)] || "Express Zone";
+      document.getElementById("current-pincode").textContent = `${pin}, ${city}`;
+      closePincodeModal();
+      showToast(`Delivery updated to ${pin} (${city}) — Same-Day Dispatch Available! 🚚`);
+    }
+
+    function handleNewsletter(e) {
+      e.preventDefault();
+      e.target.reset();
+      showToast("🌈 Welcome to the Marbles Rainbow Club! Use code MARBLES20 at checkout.");
+    }
+
+    function showToast(message) {
+      const container = document.getElementById("toast-container");
+      const toast = document.createElement("div");
+      toast.className = "bg-slate-900 text-white text-xs sm:text-sm font-bold px-5 py-3 rounded-full shadow-xl border border-amber-300/40 flex items-center gap-2 transition-all duration-300";
+      toast.textContent = message;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = "0";
+        toast.style.transform = "translateY(10px)";
+        setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+  </script>
+</body>
+</html>
